@@ -5,7 +5,7 @@
  [DinoHaven_Reef]
 
 
-| Command | Value Format | Description | Multiple Allowed | Default | Example |
+| Command | Value | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
 | Timer | Number | How often in seconds you want the Haven to spawn a dino. | No | 25 | `Timer=300` Spawn a dino every 300 seconds. |
 | FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes | FishFeed:180 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
