@@ -2,7 +2,7 @@
 
 ### Section Name:
 
- [DinoHavens_Anthill]
+ [DinoHaven_AntHill]
 
 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
