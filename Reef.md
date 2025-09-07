@@ -13,9 +13,10 @@
 | SpawnDinos | String | What dinos do you want the structure to spawn when activated | Yes | `Salmon, and Coel` | `SpawnDinos=Dodo_Character_BP_C,Dilo_Character_BP_C` spawns dodos and dilos |
 | WorkerDinos | String | What dinos do you want to get rewards when killing the `SpawnDinos` | Yes | `Otter` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor killed a `SpawnDino` they would get the `RewardItem(s)` |
 | MaxSpawns | Number | How many `SpawnDinos` can be withing the radius before the Haven stops Spawning them | No | 5 | `MaxSapwns=10` Allows 10 `SpawnDinos` to be within range before it stops spawning them |
-| ---- | --- | ------------------------------ | -- | --- | ------- |
+| ---- | --- | ----------- | -- | --- | ------- |
 | BasicFeedCost | String | What Item(s) you want the Fish Feed to need for crafting. | Yes | `Worms:10 Honey:5` | `BasicFeedCost=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` Basic Fish feed would be crafted using 5 wood and 10 fiber |
 | DigRewards | String | What Item(s) you want the pitchfork to gather when used on the ground. | Yes | Random Amount Up to 10 `Soil` and 4 `Worms` | `DigRewards=PrimalItemResource_Wood_C:1,PrimalItemResource_Fiber_C:25` The pitchfork would now gather up to 1 wood and up to 25 Fiber randomly each time |
+| ---- | --- | ----------- | -- | --- | ------- |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
 
