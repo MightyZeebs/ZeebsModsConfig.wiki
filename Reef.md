@@ -7,7 +7,7 @@
 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
-| Timer | NumberInSeconds | How often in seconds you want the Haven to spawn a dino. | No | 25 | `Timer=300` Spawn a dino every 300 seconds. |
+| Timer | Number | How often in seconds you want the Haven to spawn a dino. | No | 25 | `Timer=300` Spawn a dino every 300 seconds. |
 | FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes | FishFeed:180 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
 | RewardItems | String | Rewards produced per `SpawnDino` killed by `worker dino`. | Yes | `SilicaPearls:5` | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` Your worker dino would gather the normal fish drops as usual but also get 5 wood and 10 fiber |
 | SpawnDinos | String | What dinos do you want the structure to spawn when activated | Yes | `Salmon, and Coel` | `SpawnDinos=Dodo_Character_BP_C,Dilo_Character_BP_C` spawns dodos and dilos |
