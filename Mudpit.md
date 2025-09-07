@@ -10,4 +10,11 @@
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
 
-## Worker
+## ini options Index
+
+| Section | Link |
+|:--|:--|
+| Mudpit | [[Mudpit]] |
+| Anthill | [[Anthill]] |
+| Reef | [[Reef]] |
+
