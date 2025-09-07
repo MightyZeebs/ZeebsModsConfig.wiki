@@ -2,7 +2,7 @@
 
 ### Section Name:
 
- [DinoHavens_Anthill]
+ [DinoHavens_Mudpit]
 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
