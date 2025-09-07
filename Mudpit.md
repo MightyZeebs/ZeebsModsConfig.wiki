@@ -1,5 +1,9 @@
 # Mudpit INI
 
+### Section Name:
+
+ [DinoHavens_Anthill]
+
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
 | Timer | NumberInSeconds | How often in seconds you want the Haven to generate the reward item(s). | No | 10 | `Timer=300` Generates reward items every 300 seconds. |
