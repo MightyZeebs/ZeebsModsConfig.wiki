@@ -1,18 +1,13 @@
-# Haven Mod INI Overview
-You do not need to set anything for the mod to work. Every key has a default. Only override what you want. The mod was made to be extremely customizable and compatible with other mod's items. 
+## Welcome to MightyZeebs's Modding Wiki!
+This is the central hub for detailed guides, INI configuration options, frequently asked questions, and spawn codes for all of my Ark: Survival Ascended projects. My goal is to create immersive, server-friendly mods that add new gameplay loops and quality-of-life features to the game.
 
-## Where to put settings
-Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to steam, right click, "Browse Local Files" then go into 
-`ShooterGame\Saved\Config\Windows\GameUserSettings.ini`
+Use the index below to navigate to the specific mod you're interested in.
 
-# Things to know
-* There are two commands that might not be expected to be under reef section that are. `BasicFeedCost` for the new item crafting req and `DigRewards` for what is gathered with the pitchfork
+### Mod Index
 
-## ini options Index
-
-| Section | Link |
-|:--|:--|
-| Mudpit | [[Mudpit]] |
-| Anthill | [[Anthill]] |
-| Reef | [[Reef]] |
-
+| Mod Name | Wiki Page | CurseForge Link | Description |
+| :--- | :--- | :--- | :--- |
+| **Dino Havens** | [[Dino Havens]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/dino-havens) | Adds specialized structures that give underused dinos a purpose by passively generating resources. |
+| **Primitive Blowgun** | [[Primitive Blowgun]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/primitive-blowgun) | Introduces a silent, high-torpor blowgun as a primitive alternative to firearms for taming. |
+| **Engrams Return!** | [[Engrams Return!]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/engrams-return) | A utility mod that re-enables vanilla crafting recipes for items that are normally uncraftable. |
+| **Death Backpack** | [[Death Backpack]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/death-backpack) | A quality-of-life mod that places your inventory in a backpack upon death, preventing items from spilling. |
