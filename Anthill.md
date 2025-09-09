@@ -23,4 +23,4 @@
 | Mudpit | [[Mudpit]] |
 | Anthill | [[Anthill]] |
 | Reef | [[Reef]] |
-
+| Beaver Dam | [[Beaver Dam]]
