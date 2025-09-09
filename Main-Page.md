@@ -8,6 +8,6 @@ Use the index below to navigate to the specific mod you're interested in.
 | Mod Name | Wiki Page | CurseForge Link | Description |
 | :--- | :--- | :--- | :--- |
 | **Dino Havens** | [[Dino Havens]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/dino-havens) | Adds specialized structures that give underused dinos a purpose by passively generating resources. |
+| **Farmers Heaven - Dirt Plots** | [[Farmers Heaven - Dirt Plots]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/farmers-heaven-dirt-plots) | A immersion mod for farming adding dirt plots and a scarecrow for greenhouse effect. |
 | **Primitive Blowgun** | [[Primitive Blowgun]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/primitive-blowgun) | Introduces a silent, high-torpor blowgun as a primitive alternative to firearms for taming. |
-| **Engrams Return!** | [[Engrams Return!]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/engrams-return) | A utility mod that re-enables vanilla crafting recipes for items that are normally uncraftable. |
-| **Death Backpack** | [[Death Backpack]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/death-backpack) | A quality-of-life mod that places your inventory in a backpack upon death, preventing items from spilling. |
+| **Engrams Return** | [[Engrams Return!]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/engrams-return) | A utility mod that re-enables vanilla crafting recipes for items that are normally uncraftable. |
