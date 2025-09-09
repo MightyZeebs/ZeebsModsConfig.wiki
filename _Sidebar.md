@@ -1,4 +1,4 @@
-* **[[Main Page]}**
+* **[[Main Page]]**
 
 **--- My Mods ---**
 
