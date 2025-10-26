@@ -1,23 +1,24 @@
-**Navigation**
-* [[Home]]
+**Home**
+* [[Main Page]]
 
 ---
 
-## My Mods
+## Mods
 
 * [[Dino Havens]]
-* [[Engrams Return]]
-* [[Farmers Heaven]]
+* [[Engrams Return!]]
+* [[Farmers Heaven Dirt Plots]]
+* [[Primitive Blowgun]]
 
 ---
 
-### Dino Havens Details
-* [[Mudpit]]
+### Dino Havens Structures
+
+* [[Beaver Dam]]
 * [[Anthill]]
+* [[Mudpit]]
 * [[Reef]]
 
 ---
 
-**Other Info**
-* [[Contribution Guidelines]]
-* [[Frequently Asked Questions]]
+*Optional: Add links to other relevant pages like Installation, Contribution Guidelines, etc.*
