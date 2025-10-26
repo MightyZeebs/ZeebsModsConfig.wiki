@@ -8,7 +8,7 @@
 Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to steam, right click, "Browse Local Files" then go into 
 `ShooterGame\Saved\Config\Windows\GameUserSettings.ini`
 
-## ini Section Name:
+## ini Section:
 
  `[EnableEngrams]`
 
