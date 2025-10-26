@@ -13,17 +13,14 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 | Section | Link |
 |:--|:--|
-| Mudpit | [Mudpit](#mudpit) |
 | Anthill | [Anthill](#AntHill) |
-| Reef | [Reef](#Reef) |
+| Mudpit | [Mudpit](#mudpit) |
 | Beaver Dam | [Beaver Dam](#beaver-dam) |
+| Reef | [Reef](#Reef) |
 
 # AntHill
-
 ### ini Section Name:
-
  [DinoHaven_AntHill]
-
 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
