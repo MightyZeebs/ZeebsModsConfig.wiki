@@ -7,9 +7,11 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 `ShooterGame\Saved\Config\Windows\GameUserSettings.ini`
 
 # Things to know
-* There are two commands that might not be expected to be under reef section that are. `BasicFeedCost` for the new item crafting req and `DigRewards` for what is gathered with the pitchfork
+* There are two main types of structures. 
+1.) Spawner structures that when fueled/activated will spawn dinos and give rewards when they are killed. 
+2.)Worker Stations that when the correct dino is working the structure while its activate will generate rewards inside of it. 
 
-## ini options Index
+## Structures available
 
 | Section | Link |
 |:--|:--|
