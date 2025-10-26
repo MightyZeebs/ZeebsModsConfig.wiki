@@ -18,9 +18,9 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | Reef | [Reef](#Reef-ini) |
 | Beaver Dam | [Beaver Dam](#beaver-dam-ini) |
 
-# AntHill INI
+# AntHill
 
-### Section Name:
+### ini Section Name:
 
  [DinoHaven_AntHill]
 
@@ -35,9 +35,9 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | MaxSpawns | Number | How many `SpawnDinos` can be withing the radius before the Haven stops Spawning them | No | 5 | `MaxSpawns=10` Allows 10 `SpawnDinos` to be within range before it stops spawning them |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
-# Mudpit INI
+# Mudpit
 
-### Section Name:
+### ini Section Name:
 
  [DinoHaven_Mudpit]
 
@@ -50,9 +50,9 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
-# Beaver Dam INI
+# Beaver Dam
 
-### Section Name:
+### ini Section Name:
 
  [DinoHaven_BeaverDam]
 
@@ -65,8 +65,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
-# Reef INI
-
+# Reef
 # Things to know
 *  Soil, worms and pitchfork are all new items that are in the default for some categories
 * The size of the fish in filled fish baskets boost the QTY of the reward Item. So for 5 pearls each kill, if you have a 2x size fish itll be 10 each kill
@@ -74,10 +73,9 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 
 
-### Section Name:
+### ini Section Name:
 
  [DinoHaven_Reef]
-
 
 | Command | Value | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
