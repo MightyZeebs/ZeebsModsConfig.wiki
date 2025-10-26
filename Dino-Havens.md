@@ -22,7 +22,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 # AntHill
 ### ini Section Name:
- [DinoHaven_AntHill]
+ `[DinoHaven_AntHill]`
 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
@@ -38,7 +38,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 ### ini Section Name:
 
- [DinoHaven_Mudpit]
+ `[DinoHaven_Mudpit]`
 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
@@ -53,7 +53,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 ### ini Section Name:
 
- [DinoHaven_BeaverDam]
+ `[DinoHaven_BeaverDam]`
 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
@@ -74,7 +74,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 ### ini Section Name:
 
- [DinoHaven_Reef]
+ `[DinoHaven_Reef]`
 
 | Command | Value | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
