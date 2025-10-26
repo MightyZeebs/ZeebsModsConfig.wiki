@@ -63,7 +63,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
 # Reef
-# Things to know
+## Things to know
 *  Soil, worms and pitchfork are all new items that are in the default for some categories
 * The size of the fish in filled fish baskets boost the QTY of the reward Item. So for 5 pearls each kill, if you have a 2x size fish itll be 10 each kill
 
