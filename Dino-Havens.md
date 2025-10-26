@@ -8,8 +8,8 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 # Things to know
 * There are two main types of structures. 
-1.) Spawner structures that when fueled/activated will spawn dinos and give rewards when they are killed. 
-2.)Worker Stations that when the correct dino is working the structure while its activate will generate rewards inside of it. 
+1.  Spawner structures that when fueled/activated will spawn dinos and give rewards when they are killed. 
+2. Worker Stations that when the correct dino is working the structure while its activate will generate rewards inside of it. 
 
 ## Structures available
 
