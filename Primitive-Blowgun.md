@@ -7,6 +7,11 @@ Perfect for stealthy takedowns without alerting nearby creatures.
 
 Crafting in player inventory by default for maximum compatibility with large overhaul mods.
 
+🤝 Compatibility
+
+Designed to work perfectly alongside mods like Medieval Guilds and Goblins.
+
+For a more integrated experience, check out my other mod
 ## Spawn Codes
 
 | Item | Full Spawn code |
