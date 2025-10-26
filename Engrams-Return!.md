@@ -21,6 +21,10 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | `Remaps` | Comma-separated list of Item Class Names | Prevents the game/overhaul mods from remapping the specified item(s) to different items. Ensures the original item is obtained/craftable. | Yes (Comma-separated list) | None | `Remaps=PrimalItemResource_Electronics_C` |
 | `EngramWorkbench`| Comma-separated list of Engram Class Names | Adds the specified engrams to the crafting inventory of the mod's custom "Engram Workbench" structure. Useful for crafting removed items. | Yes (Comma-separated list) | None | `EngramWorkbench=EngramEntry_Wasteland_VehicleGarage_C,EngramEntry_DinoLeash_C` |
 | `OverrideUnlock` | Comma-separated list of Engram Class Names | Allows unlock of the specified engram(s) at Level 1 for all players, bypassing level requirements, costs, and boss fight prerequisites. | Yes (Comma-separated list) | None | `OverrideUnlock=EngramEntry_TekReplicator_C` |
+
+### Useful Logging Options under the same header
+| Command | Value Format | Description | Multiple Allowed | Default | Example |
+| :-- | :-- | :-- | :-- | :-- | :-- |
 | `ShowEngramList` | Bool | Debug: If `1`, prints a list of all available engrams in the list for the player (includes modded engrams) to the server log/console on startup. Useful for finding class names. | No | `0` (Off) | `ShowEngramList=1` |
 | `ShowRemaps` | Bool | Debug: If `1`, prints a list of all active item remaps detected by the game to the server log/console on startup. | No | `0` (Off) | `ShowRemaps=1` |
 | `ShowRemoved` | Bool | Debug: If `1`, prints a list of engrams detected as removed/hidden by the game/mods to the server log/console on startup. | No | `0` (Off) | `ShowRemoved=1` |
