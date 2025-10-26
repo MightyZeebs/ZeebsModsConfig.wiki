@@ -1,5 +1,4 @@
-### Mod Index
-
+### All of my Mods
 | Mod Name | Wiki Page | CurseForge Link | Description |
 | :--- | :--- | :--- | :--- |
 | **Dino Havens** | [[Dino Havens]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/zeebs-dino-havens) | Adds specialized structures that give underused dinos a purpose by passively generating resources. |
