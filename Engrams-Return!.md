@@ -1,18 +1,16 @@
-# Engrams Return
-### When to Use This Mod?
+# When to Use This Mod?
 ✅ Restoring Disabled Engrams – If another mod hides or removes specific engrams, you can bring them back without conflicts.
 ✅ Fixing Crafting Issues – Some mods remap crafting stations, or resources, making certain engrams inaccessible. Engram Return lets you remove unnecessary crafting prerequisites.
 ✅ Adding Engrams to Custom Workbenches – Integrate missing engrams blueprints into a custom crafting station.
 ✅ Identifying and Debugging Engram Issues – Built-in log commands help you track engram changes in your server.
 
-## Where to put settings
+# Where to put settings
 Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to steam, right click, "Browse Local Files" then go into 
 `ShooterGame\Saved\Config\Windows\GameUserSettings.ini`
 
-## ini options Index
-### Section Name:
+## ini Section Name:
 
- [EnableEngrams]
+ `[EnableEngrams]`
 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
 | :-- | :-- | :-- | :-- | :-- | :-- |
