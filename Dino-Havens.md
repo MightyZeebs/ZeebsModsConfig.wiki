@@ -13,8 +13,8 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 | Section | Link |
 |:--|:--|
-| Mudpit | [Mudpit](#Mudpit) |
-| Anthill | [Anthill](#AntHill) |
+| Mudpit | * [Mudpit](#Mudpit) |
+| Anthill | * [Anthill](#AntHill) |
 | Reef | [[Reef]] |
 | Beaver Dam | [[Beaver Dam]]
 
