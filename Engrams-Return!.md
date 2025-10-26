@@ -14,8 +14,8 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
  [EnableEngrams]
 
-| Command          | Value Format                                             | Description                                                                                                                               | Multiple Allowed           | Default   | Example                                                                          |
-| :--------------- | :------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------- | :------------------------- | :-------- | :------------------------------------------------------------------------------- |
+| Command | Value Format | Description | Multiple Allowed | Default | Example |
+| :-- | :-- | :-- | :-- | :-- | :-- |
 | `Engrams`        | Comma-separated list of Engram Class Names             | Adds specified engrams back to the learnable list and automatically removes their original prerequisites.                                    | Yes (Comma-separated list) | None      | `Engrams=EngramEntry_DinoLeash_C,EngramEntry_Steampunk_GooGun_C`                   |
 | `DisablePreReqs` | Comma-separated list of Engram Class Names             | Removes only the prerequisite engrams for the specified engram(s), allowing them to be learned without needing prior unlocks.              | Yes (Comma-separated list) | None      | `DisablePreReqs=EngramEntry_Crossbow_C`                                            |
 | `Remaps`         | Comma-separated list of Item Class Names                 | Prevents the game/overhaul mods from remapping the specified item(s) to different items. Ensures the original item is obtained/craftable. | Yes (Comma-separated list) | None      | `Remaps=PrimalItemResource_Electronics_C`                                          |
