@@ -1,19 +1,13 @@
+## Welcome to MightyZeebs's Modding Wiki!
+This is the central hub for detailed guides, INI configuration options, frequently asked questions, and spawn codes for all of my Ark: Survival Ascended projects. My goal is to create immersive, extremely configurable mods that add new gameplay loops and quality-of-life features to the game.
 
-# Haven Mod INI Overview
-You do not need to set anything for the mod to work. Every key has a default. Only override what you want. The mod was made to be extremely customizable and compatible with other mod's items. 
+Use the index below to navigate to the specific mod you're interested in.
 
-## Where to put settings
-Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to steam, right click, "Browse Local Files" then go into 
-`ShooterGame\Saved\Config\Windows\GameUserSettings.ini`
+### Mod Index
 
-# Things to know
-* There are two commands that might not be expected to be under reef section that are. `BasicFeedCost` for the new item crafting req and `DigRewards` for what is gathered with the pitchfork
-
-## ini options Index
-
-| Section | Link |
-|:--|:--|
-| Mudpit | [[Mudpit]] |
-| Anthill | [[Anthill]] |
-| Reef | [[Reef]] |
-| Beaver Dam | [[Beaver Dam]]
+| Mod Name | Wiki Page | CurseForge Link | Description |
+| :--- | :--- | :--- | :--- |
+| **Dino Havens** | [[Dino Havens]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/zeebs-dino-havens) | Adds specialized structures that give underused dinos a purpose by passively generating resources. |
+| **Farmers Heaven - Dirt Plots** | [[Farmers Heaven - Dirt Plots]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/farmers-heaven-dirt-plots) | A immersion mod for farming adding dirt plots and a scarecrow for greenhouse effect. |
+| **Primitive Blowgun** | [[Primitive Blowgun]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/medieval-blowgun-blowpipe-darts) | Introduces a silent, high-torpor blowgun as a primitive alternative to firearms for taming. |
+| **Engrams Return** | [[Engrams Return!]] | [CurseForge](https://www.curseforge.com/ark-survival-ascended/mods/engrams-return) | A utility mod that re-enables vanilla engrams for items that are other mods disable or remap. |
