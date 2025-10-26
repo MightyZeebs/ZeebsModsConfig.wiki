@@ -1,5 +1,5 @@
-# Primitive Blowgun
-🎯 Features 🏹 The Primitive Blowpipe
+
+# 🎯 Features 🏹 The Primitive Blowpipe
 
 A silent, primitive alternative to the rifle and tranquilizer darts.
 
@@ -7,12 +7,12 @@ Perfect for stealthy takedowns without alerting nearby creatures.
 
 Crafting in player inventory by default for maximum compatibility with large overhaul mods.
 
-🤝 Compatibility
+# 🤝 Compatibility
 
 Designed to work perfectly alongside mods like Medieval Guilds and Goblins.
 
 For a more integrated experience, check out my other mod [[Engrams Return!]]
-## Spawn Codes
+# Spawn Codes
 
 | Item | Full Spawn code |
 |:--|:--|
