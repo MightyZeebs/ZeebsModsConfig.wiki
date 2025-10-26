@@ -11,10 +11,9 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 ## ini options Index
 
-| Section | Link |
-|:--|:--|
-| Mudpit | * [Mudpit](#Mudpit) |
-| Anthill | * [Anthill](#AntHill) |
+
+* [Mudpit](#Mudpit) |
+* [Anthill](#AntHill) |
 | Reef | [[Reef]] |
 | Beaver Dam | [[Beaver Dam]]
 
