@@ -6,7 +6,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 `ShooterGame\Saved\Config\Windows\GameUserSettings.ini`
 
 # ini options
-#Section Name
+## Section Name
  `[DirtPlots]`
 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
