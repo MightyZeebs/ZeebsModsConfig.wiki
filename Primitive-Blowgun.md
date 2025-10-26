@@ -11,7 +11,7 @@ Crafting in player inventory by default for maximum compatibility with large ove
 
 Designed to work perfectly alongside mods like Medieval Guilds and Goblins.
 
-For a more integrated experience, check out my other mod
+For a more integrated experience, check out my other mod [[Engrams Return!]]
 ## Spawn Codes
 
 | Item | Full Spawn code |
