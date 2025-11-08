@@ -27,3 +27,8 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | `ShowRemaps` | Bool | Debug: If `1`, prints a list of all active item remaps detected by the game to the server log/console on startup. | No | `0` (Off) | `ShowRemaps=1` |
 | `ShowRemoved` | Bool | Debug: If `1`, prints a list of engrams detected as removed/hidden by the game/mods to the server log/console on startup. | No | `0` (Off) | `ShowRemoved=1` |
 | `ShowAll` | Bool | Debug: If `1`, Prints all base game engrams (does not include modded engrams). Less useful than ShowEngramList but provides a full vanilla engram list. | No | `0` (Off) | `ShowAll=1` |
+
+# Spawn Command and Item Class Name
+| Item | Class Name | Spawn Command |
+|:--|:--|:--|
+| Engram Workbench | PrimalItemStructure_EngramWorkbench | cheat giveitem "/EngramReturn/PrimalItemStructure_EngramWorkbench.PrimalItemStructure_EngramWorkbench" 1 0 0 false | 
