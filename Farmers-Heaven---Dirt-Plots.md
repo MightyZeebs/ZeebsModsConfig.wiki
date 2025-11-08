@@ -19,9 +19,10 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
 ## Spawn commands and class names
- `[DirtPlots]`
 
 | Item | Class Name | Spawn Command |
 |:--|:--|:--|
 | Scarecrow | PrimalItemStructure_Scarecorw_D | cheat giveitem "/DirtPlot/Scarecrow/PrimalItemStructure_Scarecrow_D.PrimalItemStructure_Scarecrow_D" 1 0 0 false | 
 | Pitchfork | PrimalItem_WeaponPitchfork_Farmer | cheat giveitem "/DirtPlot/Tools/Pitchfork/Weap/PrimalItem_WeaponPitchfork_Farmer.PrimalItem_WeaponPitchfork_Farmer" 1 0 0 false |
+| Large Dirt Crop Plot | PrimalItemStructure_CropPlot_Large_Child_Dirty | cheat giveitem "/DirtPlot/PrimalItemStructure_CropPlot_Large_Child_Dirty.PrimalItemStructure_CropPlot_Large_Child_Dirty" 1 0 0 false |
+| Quarter Dirt Crop Plot | rimalItemStructure_CropPlot_Quarter_Dirty | cheat giveitem "/DirtPlot/SmallerPlots/PrimalItemStructure_CropPlot_Quarter_Dirty.PrimalItemStructure_CropPlot_Quarter_Dirty" 1 0 0 false |
