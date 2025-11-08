@@ -17,3 +17,11 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | FleeEndDelay | Number In Seconds | The seconds after a dino leaves the scarecrow range. | No | 5 | `FLeeEndDelay:30` Dinos would be scared and run an additional 30 seconds away after leaving the range. |
 | DigAnywhere | Bool | Removes all the restrictions on where the pitchfork can 'dig'. Useful for modded maps that might not have materials set in a way that works nicely. | No | 0 | `DigAnywhere=1` You would be able to dig on concrete. |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
+
+## Spawn commands and class names
+ `[DirtPlots]`
+
+| Item | Class Name | Spawn Command |
+|:--|:--|:--|
+| Scarecrow | PrimalItemStructure_Scarecorw_D | cheat giveitem "/DirtPlot/Scarecrow/PrimalItemStructure_Scarecrow_D.PrimalItemStructure_Scarecrow_D" 1 0 0 false | 
+| Pitchfork | PrimalItem_WeaponPitchfork_Farmer | cheat giveitem "/DirtPlot/Tools/Pitchfork/Weap/PrimalItem_WeaponPitchfork_Farmer.PrimalItem_WeaponPitchfork_Farmer" 1 0 0 false |
