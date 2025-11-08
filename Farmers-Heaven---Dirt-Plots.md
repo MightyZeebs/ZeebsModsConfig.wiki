@@ -18,7 +18,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | DigAnywhere | Bool | Removes all the restrictions on where the pitchfork can 'dig'. Useful for modded maps that might not have materials set in a way that works nicely. | No | 0 | `DigAnywhere=1` You would be able to dig on concrete. |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
-## Spawn commands and class names
+# Spawn commands and class names
 
 | Item | Class Name | Spawn Command |
 |:--|:--|:--|
