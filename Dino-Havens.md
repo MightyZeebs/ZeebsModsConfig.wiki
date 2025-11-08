@@ -21,7 +21,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | Reef | [Reef](#Reef) |
 
 # AntHill
-### ini Section Name:
+## ini Section Name:
  `[DinoHaven_AntHill]`
 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
@@ -34,9 +34,12 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | MaxSpawns | Number | How many `SpawnDinos` can be withing the radius before the Haven stops Spawning them | No | 5 | `MaxSpawns=10` Allows 10 `SpawnDinos` to be within range before it stops spawning them |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
+## Spawn Command and Item Class Name
+| Item | Class Name | Spawn Command |
+| Ant Hill | PrimalItemStructure_ZDH_AntHill | cheat giveitem "/Zeebs_Dino_Havens/AntHill/PrimalItemStructure_ZDH_AntHill.PrimalItemStructure_ZDH_AntHill" 1 0 0 false |
 # Mudpit
 
-### ini Section Name:
+## ini Section Name:
 
  `[DinoHaven_Mudpit]`
 
@@ -49,9 +52,13 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
+## Spawn Command and Item Class Name
+| Item | Class Name | Spawn Command |
+| Mud Pit | PrimalItemStructure_ZDH_Mudpit | cheat giveitem "/Zeebs_Dino_Havens/MudPit/PrimalItemStructure_ZDH_Mudpit.PrimalItemStructure_ZDH_Mudpit" 1 0 0 false |
+
 # Beaver Dam
 
-### ini Section Name:
+## ini Section Name:
 
  `[DinoHaven_BeaverDam]`
 
@@ -64,13 +71,14 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 
+## Spawn Command and Item Class Name
+| Item | Class Name | Spawn Command |
+| Beaver Dam | PrimalItemStructure_ZDH_BeaverDam | cheat giveitem "/Zeebs_Dino_Havens/BeaverDam/PrimalItemStructure_ZDH_BeaverDam.PrimalItemStructure_ZDH_BeaverDam" 1 0 0 false |
+
 # Reef
 ## Things to know
 *  Soil, worms and pitchfork are all new items that are in the default for some categories
 * The size of the fish in filled fish baskets boost the QTY of the reward Item. So for 5 pearls each kill, if you have a 2x size fish itll be 10 each kill
-
-
-
 
 ### ini Section Name:
 
@@ -89,3 +97,12 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | DigRewards | String | What Item(s) you want the pitchfork to gather when used on the ground. | Yes | Random Amount Up to `10 Soil` and `4 Worms` | `DigRewards=PrimalItemResource_Wood_C:1,PrimalItemResource_Fiber_C:25` The pitchfork would now gather up to 1 wood and up to 25 Fiber randomly each time |
 | ---- | --- | ----------- | -- | --- | ------- |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
+
+## Spawn Command and Item Class Name
+| Item | Class Name | Spawn Command |
+|:--|:--|:--|
+| Artificial Reef | PrimalItemStructure_ZDH_Reef | cheat giveitem "/Zeebs_Dino_Havens/CoralReef/PrimalItemStructure_ZDH_Reef.PrimalItemStructure_ZDH_Reef" 1 0 0 false |
+| Primitive Pitchfork | PrimalItem_WeaponPitchfork | cheat giveitem "/Zeebs_Dino_Havens/CoralReef/Pitchfork/Weap/PrimalItem_WeaponPitchfork.PrimalItem_WeaponPitchfork" 1 0 0 false |
+| Work | PrimalItemConsumable_Worms |cheat giveitem "/Zeebs_Dino_Havens/CoralReef/Pitchfork/GatherableResources/Worm/PrimalItemConsumable_Worms.PrimalItemConsumable_Worms" 1 0 0 false |
+| Soil | PrimalItemResource_Soil | cheat giveitem "/Zeebs_Dino_Havens/CoralReef/Pitchfork/GatherableResources/Soil/PrimalItemResource_Soil.PrimalItemResource_Soil" 1 0 0 false |
+
