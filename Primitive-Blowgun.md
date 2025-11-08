@@ -15,5 +15,6 @@ For a more integrated experience, check out my other mod [[Engrams Return!]]
 
 # Spawn Command and Item Class Name
 | Item | Class Name | Spawn Command |
+|:--|:--|:--|
 | Blowgun | PrimalItem_WeaponBlowgun | `cheat giveitem "/PrimitiveBlowgun/PrimalItem_WeaponBlowgun.PrimalItem_WeaponBlowgun" 1 0 0` |
 | Blowgun Tranq Dart | PrimalItemAmmo_TranqBlowDart | `cheat giveitem "/PrimitiveBlowgun/Darts/PrimalItemAmmo_TranqBlowDart.PrimalItemAmmo_TranqBlowDart" 1 0 0` | 
