@@ -106,6 +106,15 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | ---- | --- | ----------- | -- | --- | ------- |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
 
+## Spawn Command and Item Class Name
+| Item | Class Name | Spawn Command |
+|:--|:--|:--|
+| Artificial Reef | PrimalItemStructure_ZDH_Reef | cheat giveitem "/Zeebs_Dino_Havens/CoralReef/PrimalItemStructure_ZDH_Reef.PrimalItemStructure_ZDH_Reef" 1 0 0 false |
+| Primitive Pitchfork | PrimalItem_WeaponPitchfork | cheat giveitem "/Zeebs_Dino_Havens/CoralReef/Pitchfork/Weap/PrimalItem_WeaponPitchfork.PrimalItem_WeaponPitchfork" 1 0 0 false |
+| Work | PrimalItemConsumable_Worms |cheat giveitem "/Zeebs_Dino_Havens/CoralReef/Pitchfork/GatherableResources/Worm/PrimalItemConsumable_Worms.PrimalItemConsumable_Worms" 1 0 0 false |
+| Soil | PrimalItemResource_Soil | cheat giveitem "/Zeebs_Dino_Havens/CoralReef/Pitchfork/GatherableResources/Soil/PrimalItemResource_Soil.PrimalItemResource_Soil" 1 0 0 false |
+| Beaver Dam | PrimalItemStructure_ZDH_BeaverDam | cheat giveitem "/Zeebs_Dino_Havens/BeaverDam/PrimalItemStructure_ZDH_BeaverDam.PrimalItemStructure_ZDH_BeaverDam" 1 0 0 false |
+
 # Dodo Nest
 ## Things to know
 *  Will only work on Extra Small and Small Eggs
