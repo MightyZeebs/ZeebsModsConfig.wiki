@@ -59,6 +59,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 ## Spawn Command and Item Class Name
 | Item | Class Name | Spawn Command |
+|:--|:--|:--|
 | Mud Pit | PrimalItemStructure_ZDH_Mudpit | cheat giveitem "/Zeebs_Dino_Havens/MudPit/PrimalItemStructure_ZDH_Mudpit.PrimalItemStructure_ZDH_Mudpit" 1 0 0 false |
 
 # Beaver Dam
@@ -79,6 +80,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 ## Spawn Command and Item Class Name
 | Item | Class Name | Spawn Command |
+|:--|:--|:--|
 | Beaver Dam | PrimalItemStructure_ZDH_BeaverDam | cheat giveitem "/Zeebs_Dino_Havens/BeaverDam/PrimalItemStructure_ZDH_BeaverDam.PrimalItemStructure_ZDH_BeaverDam" 1 0 0 false |
 
 # Reef
@@ -131,5 +133,6 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 
 ## Spawn Command and Item Class Name
 | Item | Class Name | Spawn Command |
+|:--|:--|:--|
 | DodoNest | PrimalItemStructure_ZDH_Nest | cheat giveitem "/Zeebs_Dino_Havens/Incubator/DodoNest/PrimalItemStructure_ZDH_Nest.PrimalItemStructure_ZDH_Nest" 1 0 0 false |
 
