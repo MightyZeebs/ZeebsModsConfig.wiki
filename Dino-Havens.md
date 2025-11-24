@@ -47,6 +47,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 |:--|:--|:--|:--|:--|:--|
 | Timer | NumberInSeconds | How often in seconds you want the Haven to generate the reward item(s). | No | 10 | `Timer=300` Generates reward items every 300 seconds. |
 | FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes | Fiber:10 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
+| WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Daeodon_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
 | RewardItems | String | Rewards produced per event. | Yes | unspecified | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
 | MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput:25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
@@ -66,6 +67,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 |:--|:--|:--|:--|:--|:--|
 | Timer | NumberInSeconds | How often in seconds you want the Haven to generate the reward item(s). | No | 10 | `Timer=300` Generates reward items every 300 seconds. |
 | FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes |Clay:15 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
+| WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Beaver_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
 | RewardItems | String | Rewards produced per event. | Yes | 97% wood, 1% Rare flower, Rare Mushroom and Cement Paste | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
 | MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 500 | `MaxOutput:25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
@@ -98,11 +100,31 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | ---- | --- | ----------- | -- | --- | ------- |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
 
+# Dodo Nest
+## Things to know
+*  Will only work on Extra Small and Small Eggs
+* Increased incubation while inside up until less than 1% is left. Than normal incubation outside (in a range) which should trigger very fast still. 
+
+### ini Section Name:
+
+ `[DinoHaven_SmallNest`
+
+| Command | Value Format | Description | Multiple Allowed | Default | Example |
+|:--|:--|:--|:--|:--|:--|
+| Timer | NumberInSeconds | How often in seconds you want the Haven to generate the reward item(s). | No | 10 | `Timer=300` Generates reward items every 300 seconds. |
+| FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes |Clay:15 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
+| WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Dodo_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
+| RewardItems | String | Rewards produced per event. | Yes | 1 Dodo Egg (not fertilized) | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
+| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 500 | `MaxOutput:25` Would limit item generations after any item hits 25 |
+| InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
+|  | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
+| ---- | --- | ----------- | -- | --- | ------- |
+| HarvestSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `5` | `HarvestSpeed=10000` Incubation would be 10000x faster |
+| AnyEgg | Bool | Allow the nest to work for any egg | No | `0` False | `AnyEgg=1` You could put a dodo egg OR a wyvern egg in or near this egg to incubate it |
+| ---- | --- | ----------- | -- | --- | ------- |
+| DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
+
 ## Spawn Command and Item Class Name
 | Item | Class Name | Spawn Command |
-|:--|:--|:--|
-| Artificial Reef | PrimalItemStructure_ZDH_Reef | cheat giveitem "/Zeebs_Dino_Havens/CoralReef/PrimalItemStructure_ZDH_Reef.PrimalItemStructure_ZDH_Reef" 1 0 0 false |
-| Primitive Pitchfork | PrimalItem_WeaponPitchfork | cheat giveitem "/Zeebs_Dino_Havens/CoralReef/Pitchfork/Weap/PrimalItem_WeaponPitchfork.PrimalItem_WeaponPitchfork" 1 0 0 false |
-| Work | PrimalItemConsumable_Worms |cheat giveitem "/Zeebs_Dino_Havens/CoralReef/Pitchfork/GatherableResources/Worm/PrimalItemConsumable_Worms.PrimalItemConsumable_Worms" 1 0 0 false |
-| Soil | PrimalItemResource_Soil | cheat giveitem "/Zeebs_Dino_Havens/CoralReef/Pitchfork/GatherableResources/Soil/PrimalItemResource_Soil.PrimalItemResource_Soil" 1 0 0 false |
+| Beaver Dam | PrimalItemStructure_ZDH_BeaverDam | cheat giveitem "/Zeebs_Dino_Havens/BeaverDam/PrimalItemStructure_ZDH_BeaverDam.PrimalItemStructure_ZDH_BeaverDam" 1 0 0 false |
 
