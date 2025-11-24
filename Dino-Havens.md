@@ -19,6 +19,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | Mudpit | [Mudpit](#mudpit) |
 | Beaver Dam | [Beaver Dam](#beaver-dam) |
 | Reef | [Reef](#Reef) |
+| DodoNest | [DodoNest](#DodoNest) |
 
 # AntHill
 ## ini Section Name:
