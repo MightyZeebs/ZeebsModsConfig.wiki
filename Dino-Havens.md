@@ -38,6 +38,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 ## Spawn Command and Item Class Name
 
 | Item | Class Name | Spawn Command |
+|:--|:--|:--|
 | Ant Hill | PrimalItemStructure_ZDH_AntHill | cheat giveitem "/Zeebs_Dino_Havens/AntHill/PrimalItemStructure_ZDH_AntHill.PrimalItemStructure_ZDH_AntHill" 1 0 0 false |
 
 # Mudpit
