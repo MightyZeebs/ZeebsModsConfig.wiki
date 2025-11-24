@@ -104,7 +104,8 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 # Dodo Nest
 ## Things to know
 *  Will only work on Extra Small and Small Eggs
-* Increased incubation while inside up until less than 1% is left. Than normal incubation outside (in a range) which should trigger very fast still. 
+* Increased incubation while inside up until less than 1% is left. 
+* Provides insulation nearby the structure to continue to incubate eggs not in inventory. Goal is to get them low inside and then drop to hatch.  
 
 ### ini Section Name:
 
@@ -121,11 +122,11 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 |  | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 | ---- | --- | ----------- | -- | --- | ------- |
 | HarvestSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `5` | `HarvestSpeed=10000` Incubation would be 10000x faster |
-| AnyEgg | Bool | Allow the nest to work for any egg | No | `0` False | `AnyEgg=1` You could put a dodo egg OR a wyvern egg in or near this egg to incubate it |
+| AnyEgg | Bool | Allow the nest to work for any egg | No | `0` False | `AnyEgg=1` You could put any egg in or near this egg to incubate it |
 | ---- | --- | ----------- | -- | --- | ------- |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
 
 ## Spawn Command and Item Class Name
 | Item | Class Name | Spawn Command |
-| Beaver Dam | PrimalItemStructure_ZDH_BeaverDam | cheat giveitem "/Zeebs_Dino_Havens/BeaverDam/PrimalItemStructure_ZDH_BeaverDam.PrimalItemStructure_ZDH_BeaverDam" 1 0 0 false |
+| DodoNest | PrimalItemStructure_ZDH_Nest | cheat giveitem "/Zeebs_Dino_Havens/Incubator/DodoNest/PrimalItemStructure_ZDH_Nest.PrimalItemStructure_ZDH_Nest" 1 0 0 false |
 
