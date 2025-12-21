@@ -149,6 +149,8 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 # Dodo Coop
 ## Things to know
 *  Will only work on Extra Small and Small Eggs
+*  Will only incubate a number of eggs equal to the number of dodos in the coop's nest (up to 6)
+*  Will multiply the reward QTY by the number of dodos in the coop's nest (up to 6)
 * Increased incubation while inside up until less than 1% is left. 
 * Provides insulation nearby the structure to continue to incubate eggs not in inventory. Goal is to get them low inside and then drop to hatch.  
 
@@ -179,6 +181,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 # Dimetrodon Nest
 ## Things to know
 *  Will only work on Medium and Large Eggs
+*  has a smoke/light effect while active. 
 * Increased incubation while inside up until less than 1% is left. 
 * Provides insulation nearby the structure to continue to incubate eggs not in inventory. Goal is to get them low inside and then drop to hatch.  
 
@@ -209,6 +212,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 # Pachy Nest
 ## Things to know
 *  Will only work on Large and Special eggs
+*  has a pink fog and blue fireflies effect while active. 
 * Increased incubation while inside up until less than 1% is left. 
 * Provides insulation nearby the structure to continue to incubate eggs not in inventory. Goal is to get them low inside and then drop to hatch.  
 
