@@ -20,6 +20,9 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | Beaver Dam | [Beaver Dam](#beaver-dam) |
 | Reef | [Reef](#Reef) |
 | Dodo Nest | [Dodo Nest](#Dodo-Nest) |
+| Dodo Nest | [Dodo Coop](#Dodo-Coop) |
+| Dodo Nest | [Dimetrodon Nest](#Dimetrodon-Nest) |
+| Dodo Nest | [Pachy Nest](#Pachy-Nest) |
 
 # AntHill
 ## ini Section Name:
