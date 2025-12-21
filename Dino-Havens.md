@@ -177,7 +177,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 |:--|:--|:--|
 | DodoNest | PrimalItemStructure_ZDH_Nest | cheat giveitem "/Zeebs_Dino_Havens/Incubator/DodoNest/PrimalItemStructure_ZDH_Nest.PrimalItemStructure_ZDH_DodoCoop" 1 0 0 false |
 
-# DimetrodonNest
+# Dimetrodon Nest
 ## Things to know
 *  Will only work on Medium and Large Eggs
 * Increased incubation while inside up until less than 1% is left. 
@@ -207,7 +207,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 |:--|:--|:--|
 | DodoNest | PrimalItemStructure_ZDH_Nest | cheat giveitem "/Zeebs_Dino_Havens/Incubator/DodoNest/PrimalItemStructure_ZDH_Nest.PrimalItemStructure_ZDH_MediumNest" 1 0 0 false |
 
-# PachyNest
+# Pachy Nest
 ## Things to know
 *  Will only work on Large and Special eggs
 * Increased incubation while inside up until less than 1% is left. 
