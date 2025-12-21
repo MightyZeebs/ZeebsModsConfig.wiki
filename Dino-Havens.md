@@ -127,9 +127,9 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | Command | Value Format | Description | Multiple Allowed | Default | Example |
 |:--|:--|:--|:--|:--|:--|
 | Timer | NumberInSeconds | How often in seconds you want the Haven to generate the reward item(s). | No | 10 | `Timer=300` Generates reward items every 300 seconds. |
-| FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes |Clay:15 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
+| FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes |Fiber:15 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
 | WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Dodo_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
-| RewardItems | String | Rewards produced per event. | Yes | 1 Dodo Egg (not fertilized) | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
+| RewardItems | String | Rewards produced per event. | Yes | N/A | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
 | MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 500 | `MaxOutput:25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 |  | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
@@ -144,3 +144,32 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 |:--|:--|:--|
 | DodoNest | PrimalItemStructure_ZDH_Nest | cheat giveitem "/Zeebs_Dino_Havens/Incubator/DodoNest/PrimalItemStructure_ZDH_Nest.PrimalItemStructure_ZDH_Nest" 1 0 0 false |
 
+# Dodo Coop
+## Things to know
+*  Will only work on Extra Small and Small Eggs
+* Increased incubation while inside up until less than 1% is left. 
+* Provides insulation nearby the structure to continue to incubate eggs not in inventory. Goal is to get them low inside and then drop to hatch.  
+
+### ini Section Name:
+
+ `[DinoHaven_Coop]`
+
+| Command | Value Format | Description | Multiple Allowed | Default | Example |
+|:--|:--|:--|:--|:--|:--|
+| Timer | NumberInSeconds | How often in seconds you want the Haven to generate the reward item(s). | No | 60 | `Timer=300` Generates reward items every 300 seconds. |
+| FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes |Seed:15 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
+| WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Dodo_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
+| RewardItems | String | Rewards produced per event. | Yes | 1 Dodo Egg per dodo (not fertilized) | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
+| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 500 | `MaxOutput:25` Would limit item generations after any item hits 25 |
+| InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
+|  | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
+| ---- | --- | ----------- | -- | --- | ------- |
+| HarvestSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `5` | `HarvestSpeed=10000` Incubation would be 10000x faster |
+| AnyEgg | Bool | Allow the nest to work for any egg | No | `0` False | `AnyEgg=1` You could put any egg in or near this egg to incubate it |
+| ---- | --- | ----------- | -- | --- | ------- |
+| DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
+
+### Spawn Command and Item Class Name
+| Item | Class Name | Spawn Command |
+|:--|:--|:--|
+| DodoNest | PrimalItemStructure_ZDH_Nest | cheat giveitem "/Zeebs_Dino_Havens/Incubator/DodoNest/PrimalItemStructure_ZDH_Nest.PrimalItemStructure_ZDH_Nest" 1 0 0 false |
