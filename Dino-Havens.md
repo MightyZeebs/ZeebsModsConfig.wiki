@@ -182,7 +182,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 ### Spawn Command and Item Class Name
 | Item | Class Name | Spawn Command |
 |:--|:--|:--|
-| DodoNest | PrimalItemStructure_ZDH_Nest | cheat giveitem "/Zeebs_Dino_Havens/Incubator/DodoNest/PrimalItemStructure_ZDH_Nest.PrimalItemStructure_ZDH_DodoCoop" 1 0 0 false |
+| DodoCoop | PrimalItemStructure_ZDH_DodoCoop | cheat giveitem "/Zeebs_Dino_Havens/Incubator/DodoNest/PrimalItemStructure_ZDH_Nest.PrimalItemStructure_ZDH_DodoCoop" 1 0 0 false |
 
 # Dimetrodon Nest
 ## Things to know
