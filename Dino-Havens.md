@@ -36,7 +36,9 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | SpawnDinos | String | What dinos do you want the structure to spawn when activated | Yes | `FlyingAnt_Character_BP_C,Ant_Character_BP_C` (The ants) | `SpawnDinos=Dodo_Character_BP_C,Dilo_Character_BP_C` spawns dodos and dilos |
 | WorkerDinos | String | What dinos do you want to get rewards when killing the `SpawnDinos` | Yes | `Toad_Character_BP_C` (Frog) | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor killed a `SpawnDino` they would get the `RewardItem(s)` |
 | MaxSpawns | Number | How many `SpawnDinos` can be withing the radius before the Haven stops Spawning them | No | 5 | `MaxSpawns=10` Allows 10 `SpawnDinos` to be within range before it stops spawning them |
-| DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
+| ---- | --- | ----------- | -- | --- | ------- |
+| DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
+
 
 ### Spawn Command and Item Class Name
 
@@ -58,7 +60,9 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | RewardItems | String | Rewards produced per event. | Yes | unspecified | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
 | MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput:25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
-| DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
+| InventorySize | Number | The number of slots for the inventory. | No | `75` | `InventorySize=500` |
+| ---- | --- | ----------- | -- | --- | ------- |
+| DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
 
 ### Spawn Command and Item Class Name
 | Item | Class Name | Spawn Command |
@@ -79,7 +83,9 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | RewardItems | String | Rewards produced per event. | Yes | 97% wood, 1% Rare flower, Rare Mushroom and Cement Paste | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
 | MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 500 | `MaxOutput:25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
-| DebugMode | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
+| InventorySize | Number | The number of slots for the inventory. | No | `75` | `InventorySize=500` |
+| ---- | --- | ----------- | -- | --- | ------- |
+| DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
 
 ## Spawn Command and Item Class Name
 | Item | Class Name | Spawn Command |
