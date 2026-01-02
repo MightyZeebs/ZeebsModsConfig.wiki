@@ -58,7 +58,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes | Fiber:10 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
 | WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Daeodon_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
 | RewardItems | String | Rewards produced per event. | Yes | unspecified | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
-| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput:25` Would limit item generations after any item hits 25 |
+| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput=25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 | InventorySize | Number | The number of slots for the inventory. | No | `75` | `InventorySize=500` |
 | ---- | --- | ----------- | -- | --- | ------- |
@@ -81,7 +81,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes |Clay:15 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
 | WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Beaver_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
 | RewardItems | String | Rewards produced per event. | Yes | 97% wood, 1% Rare flower, Rare Mushroom and Cement Paste | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
-| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 500 | `MaxOutput:25` Would limit item generations after any item hits 25 |
+| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 500 | `MaxOutput=25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 | InventorySize | Number | The number of slots for the inventory. | No | `75` | `InventorySize=500` |
 | ---- | --- | ----------- | -- | --- | ------- |
@@ -139,7 +139,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes |Fiber:10 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
 | WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Dodo_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
 | RewardItems | String | Rewards produced per event. | Yes | N/A | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
-| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput:25` Would limit item generations after any item hits 25 |
+| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput=25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 | ---- | --- | ----------- | -- | --- | ------- |
 | HarvestSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `3` | `HarvestSpeed=10000` Incubation would be 10000x faster |
@@ -170,7 +170,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes | `PrimalItemConsumableSeed:5` | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
 | WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Dodo_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
 | RewardItems | String | Rewards produced per event. | Yes | 1 Dodo Egg per dodo (not fertilized) | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
-| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput:25` Would limit item generations after any item hits 25 |
+| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput=25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 |  | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 | ---- | --- | ----------- | -- | --- | ------- |
@@ -201,7 +201,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes |SmallPoop:15,MedPoop:25,LrgPoop:40,MassivePoop:60 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
 | WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Dimetro_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
 | RewardItems | String | Rewards produced per event. | Yes | 0-5 Rare Mushrooms (RNG) | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
-| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput:25` Would limit item generations after any item hits 25 |
+| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput=25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 |  | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 | ---- | --- | ----------- | -- | --- | ------- |
@@ -232,7 +232,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | FuelItems | String:Number | Items required to power the haven. Each unit lasts the given seconds. | Yes | RareFlowers:30 | `FuelItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Thatch_C:2` Wood last 5 seconds, Thatch last 2 seconds |
 | WorkerDinos | String | What dinos can work the station allowing it to activate | Yes | `Pachyrhino_Character_BP_C` | `WorkerDinos=Toad_Character_BP_C,Raptor_Character_BP_C` If a tamed Frog or Raptor was nearby the structure would activate and generate `RewardItem(s)` |
 | RewardItems | String | Rewards produced per event. | Yes | 0-1 Ammonite Blood (RNG) | `RewardItems=PrimalItemResource_Wood_C:5,PrimalItemResource_Fiber_C:10` |
-| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 30 | `MaxOutput:25` Would limit item generations after any item hits 25 |
+| MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 30 | `MaxOutput=25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 |  | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 | ---- | --- | ----------- | -- | --- | ------- |
