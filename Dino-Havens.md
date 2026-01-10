@@ -142,7 +142,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | MaxOutput | Number | Max number of reward item in Haven before it quits generating them. | No | 200 | `MaxOutput=25` Would limit item generations after any item hits 25 |
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 | ---- | --- | ----------- | -- | --- | ------- |
-| HarvestSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `3` | `HarvestSpeed=10000` Incubation would be 10000x faster |
+| HatchSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `3` | `HatchSpeed=10000` Incubation would be 10000x faster |
 | AnyEgg | Bool | Allow the nest to work for any egg | No | `0` False | `AnyEgg=1` You could put any egg in or near this egg to incubate it |
 | ---- | --- | ----------- | -- | --- | ------- |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
@@ -174,7 +174,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 |  | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 | ---- | --- | ----------- | -- | --- | ------- |
-| HarvestSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `5` | `HarvestSpeed=10000` Incubation would be 10000x faster |
+| HartchSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `5` | `HartchSpeed=10000` Incubation would be 10000x faster |
 | AnyEgg | Bool | Allow the nest to work for any egg | No | `0` False | `AnyEgg=1` You could put any egg in or near this egg to incubate it |
 | ---- | --- | ----------- | -- | --- | ------- |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
@@ -205,7 +205,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 |  | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 | ---- | --- | ----------- | -- | --- | ------- |
-| HarvestSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `7` | `HarvestSpeed=10000` Incubation would be 10000x faster |
+| HartchSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `7` | `HatchSpeed=10000` Incubation would be 10000x faster |
 | AnyEgg | Bool | Allow the nest to work for any egg | No | `0` False | `AnyEgg=1` You could put any egg in or near this egg to incubate it |
 | ---- | --- | ----------- | -- | --- | ------- |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
@@ -236,7 +236,7 @@ Add sections in `GUS.ini` for each haven you placed. To find your GUS.ini go to 
 | InfiniteFood | Bool |Gives the worker dino infinite food. | No | 0 | `InfiniteFood=1` |
 |  | Bool | Verbose logging for troubleshooting. | No | 0 | `DebugMode=1` |
 | ---- | --- | ----------- | -- | --- | ------- |
-| HarvestSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `7` | `HarvestSpeed=10000` Incubation would be 10000x faster |
+| HatchSpeed | Number | A multiplication of how much faster you want incubation to be in the nest | No | `7` | `HartchSpeed=10000` Incubation would be 10000x faster |
 | AnyEgg | Bool | Allow the nest to work for any egg | No | `0` False | `AnyEgg=1` You could put any egg in or near this egg to incubate it |
 | ---- | --- | ----------- | -- | --- | ------- |
 | DebugMode | Bool | Verbose logging for troubleshooting. | No | `0` | `DebugMode=1` |
